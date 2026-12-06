@@ -1,7 +1,7 @@
 {
   "source": "instagram-graph-api/business_discovery",
   "sample": false,
-  "updated_at": "2026-12-05T17:52:31.986Z",
+  "updated_at": "2026-12-06T17:45:32.900Z",
   "accounts": [
     {
       "username": "grupoalbani_",
@@ -16,7 +16,7 @@
             "media_type": "VIDEO",
             "media_url": "assets/instagram/grupoalbani_/18272770903307564.jpg",
             "permalink": "https://www.instagram.com/reel/DgOBWXtRPd2/",
-            "like_count": 9,
+            "like_count": 10,
             "comments_count": 0,
             "timestamp": "2026-11-26T21:00:05+0000"
           },
@@ -72,7 +72,7 @@
       "username": "big_globos",
       "name": "Big Globos",
       "profile_picture_url": "assets/instagram/big_globos/profile.jpg",
-      "followers_count": 16363,
+      "followers_count": 16365,
       "media_count": 212,
       "media": {
         "data": [
@@ -81,7 +81,7 @@
             "media_type": "VIDEO",
             "media_url": "assets/instagram/big_globos/18162641086509934.jpg",
             "permalink": "https://www.instagram.com/reel/DgiqTpJpeWf/",
-            "like_count": 11,
+            "like_count": 12,
             "comments_count": 0,
             "timestamp": "2026-12-04T21:23:44+0000"
           },
@@ -202,7 +202,7 @@
       "username": "meleycia",
       "name": "Melé y Cía",
       "profile_picture_url": "assets/instagram/meleycia/profile.jpg",
-      "followers_count": 6282,
+      "followers_count": 6284,
       "media_count": 138,
       "media": {
         "data": [
@@ -267,7 +267,7 @@
       "username": "pallmetal",
       "name": "Pall-Metal",
       "profile_picture_url": "assets/instagram/pallmetal/profile.jpg",
-      "followers_count": 12266,
+      "followers_count": 12265,
       "media_count": 263,
       "media": {
         "data": [
