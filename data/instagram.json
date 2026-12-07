@@ -1,13 +1,13 @@
 {
   "source": "instagram-graph-api/business_discovery",
   "sample": false,
-  "updated_at": "2026-12-06T17:45:32.900Z",
+  "updated_at": "2026-12-07T22:42:14.158Z",
   "accounts": [
     {
       "username": "grupoalbani_",
       "name": "Grupo Albani",
       "profile_picture_url": "assets/instagram/grupoalbani_/profile.jpg",
-      "followers_count": 605,
+      "followers_count": 604,
       "media_count": 61,
       "media": {
         "data": [
@@ -72,10 +72,19 @@
       "username": "big_globos",
       "name": "Big Globos",
       "profile_picture_url": "assets/instagram/big_globos/profile.jpg",
-      "followers_count": 16365,
-      "media_count": 212,
+      "followers_count": 16374,
+      "media_count": 213,
       "media": {
         "data": [
+          {
+            "id": "18144699142623860",
+            "media_type": "VIDEO",
+            "media_url": "assets/instagram/big_globos/18144699142623860.jpg",
+            "permalink": "https://www.instagram.com/reel/DgnnbvqJFFZ/",
+            "like_count": 11,
+            "comments_count": 0,
+            "timestamp": "2026-12-06T19:34:41+0000"
+          },
           {
             "id": "18162641086509934",
             "media_type": "VIDEO",
@@ -120,15 +129,6 @@
             "like_count": 13,
             "comments_count": 0,
             "timestamp": "2026-11-26T21:00:04+0000"
-          },
-          {
-            "id": "17921235564523798",
-            "media_type": "CAROUSEL_ALBUM",
-            "media_url": "assets/instagram/big_globos/17921235564523798.jpg",
-            "permalink": "https://www.instagram.com/p/DgLck2PEeAN/",
-            "like_count": 6,
-            "comments_count": 1,
-            "timestamp": "2026-11-25T21:00:03+0000"
           }
         ]
       }
@@ -137,7 +137,7 @@
       "username": "donaidesa",
       "name": "Donaide",
       "profile_picture_url": "assets/instagram/donaidesa/profile.jpg",
-      "followers_count": 6058,
+      "followers_count": 6055,
       "media_count": 136,
       "media": {
         "data": [
@@ -267,8 +267,8 @@
       "username": "pallmetal",
       "name": "Pall-Metal",
       "profile_picture_url": "assets/instagram/pallmetal/profile.jpg",
-      "followers_count": 12265,
-      "media_count": 263,
+      "followers_count": 12340,
+      "media_count": 264,
       "media": {
         "data": [
           {
@@ -276,8 +276,8 @@
             "media_type": "VIDEO",
             "media_url": "assets/instagram/pallmetal/18190373797421457.jpg",
             "permalink": "https://www.instagram.com/reel/DggC-EUBOEK/",
-            "like_count": 11,
-            "comments_count": 0,
+            "like_count": 14,
+            "comments_count": 4,
             "timestamp": "2026-12-03T21:00:05+0000"
           },
           {
@@ -285,7 +285,7 @@
             "media_type": "CAROUSEL_ALBUM",
             "media_url": "assets/instagram/pallmetal/18119605337027337.jpg",
             "permalink": "https://www.instagram.com/p/Dga4IRiG8Se/",
-            "like_count": 5,
+            "like_count": 6,
             "comments_count": 0,
             "timestamp": "2026-12-01T20:50:02+0000"
           },
@@ -294,7 +294,7 @@
             "media_type": "VIDEO",
             "media_url": "assets/instagram/pallmetal/18649653994040769.jpg",
             "permalink": "https://www.instagram.com/reel/DgOBWjThaE1/",
-            "like_count": 117,
+            "like_count": 118,
             "comments_count": 12,
             "timestamp": "2026-11-26T21:00:06+0000"
           },
@@ -303,7 +303,7 @@
             "media_type": "CAROUSEL_ALBUM",
             "media_url": "assets/instagram/pallmetal/18103597361434892.jpg",
             "permalink": "https://www.instagram.com/p/DgI3uCXGyoo/",
-            "like_count": 9,
+            "like_count": 10,
             "comments_count": 0,
             "timestamp": "2026-11-24T21:00:01+0000"
           },
@@ -312,7 +312,7 @@
             "media_type": "VIDEO",
             "media_url": "assets/instagram/pallmetal/18001994073020700.jpg",
             "permalink": "https://www.instagram.com/reel/DgDxkfqhbEB/",
-            "like_count": 32,
+            "like_count": 33,
             "comments_count": 3,
             "timestamp": "2026-11-22T21:30:05+0000"
           },
@@ -321,7 +321,7 @@
             "media_type": "CAROUSEL_ALBUM",
             "media_url": "assets/instagram/pallmetal/17990301306073788.jpg",
             "permalink": "https://www.instagram.com/p/Df276jhG_1Z/",
-            "like_count": 11,
+            "like_count": 12,
             "comments_count": 0,
             "timestamp": "2026-11-17T21:50:27+0000"
           }
