@@ -1,7 +1,7 @@
 {
   "source": "instagram-graph-api/business_discovery",
   "sample": false,
-  "updated_at": "2026-12-07T22:42:14.158Z",
+  "updated_at": "2026-12-08T21:16:26.496Z",
   "accounts": [
     {
       "username": "grupoalbani_",
@@ -72,10 +72,19 @@
       "username": "big_globos",
       "name": "Big Globos",
       "profile_picture_url": "assets/instagram/big_globos/profile.jpg",
-      "followers_count": 16374,
-      "media_count": 213,
+      "followers_count": 16381,
+      "media_count": 214,
       "media": {
         "data": [
+          {
+            "id": "17954400459349481",
+            "media_type": "CAROUSEL_ALBUM",
+            "media_url": "assets/instagram/big_globos/17954400459349481.jpg",
+            "permalink": "https://www.instagram.com/p/Dgs5zXsEwzU/",
+            "like_count": 2,
+            "comments_count": 0,
+            "timestamp": "2026-12-08T20:50:59+0000"
+          },
           {
             "id": "18144699142623860",
             "media_type": "VIDEO",
@@ -120,15 +129,6 @@
             "like_count": 8,
             "comments_count": 1,
             "timestamp": "2026-11-29T22:42:48+0000"
-          },
-          {
-            "id": "18108429398017273",
-            "media_type": "VIDEO",
-            "media_url": "assets/instagram/big_globos/18108429398017273.jpg",
-            "permalink": "https://www.instagram.com/reel/DgOBVbhudoS/",
-            "like_count": 13,
-            "comments_count": 0,
-            "timestamp": "2026-11-26T21:00:04+0000"
           }
         ]
       }
@@ -137,10 +137,19 @@
       "username": "donaidesa",
       "name": "Donaide",
       "profile_picture_url": "assets/instagram/donaidesa/profile.jpg",
-      "followers_count": 6055,
-      "media_count": 136,
+      "followers_count": 6054,
+      "media_count": 137,
       "media": {
         "data": [
+          {
+            "id": "17958282759053448",
+            "media_type": "CAROUSEL_ALBUM",
+            "media_url": "assets/instagram/donaidesa/17958282759053448.jpg",
+            "permalink": "https://www.instagram.com/p/Dgs5L5xEu3f/",
+            "like_count": 1,
+            "comments_count": 0,
+            "timestamp": "2026-12-08T20:45:35+0000"
+          },
           {
             "id": "17912406855327153",
             "media_type": "VIDEO",
@@ -185,15 +194,6 @@
             "like_count": 4,
             "comments_count": 0,
             "timestamp": "2026-11-19T21:33:49+0000"
-          },
-          {
-            "id": "18151947724560135",
-            "media_type": "CAROUSEL_ALBUM",
-            "media_url": "assets/instagram/donaidesa/18151947724560135.jpg",
-            "permalink": "https://www.instagram.com/p/Df263EbEp4b/",
-            "like_count": 1,
-            "comments_count": 0,
-            "timestamp": "2026-11-17T21:41:14+0000"
           }
         ]
       }
@@ -202,10 +202,19 @@
       "username": "meleycia",
       "name": "Melé y Cía",
       "profile_picture_url": "assets/instagram/meleycia/profile.jpg",
-      "followers_count": 6284,
-      "media_count": 138,
+      "followers_count": 6281,
+      "media_count": 139,
       "media": {
         "data": [
+          {
+            "id": "18391725751233915",
+            "media_type": "CAROUSEL_ALBUM",
+            "media_url": "assets/instagram/meleycia/18391725751233915.jpg",
+            "permalink": "https://www.instagram.com/p/Dgs6ABIk8nU/",
+            "like_count": 4,
+            "comments_count": 0,
+            "timestamp": "2026-12-08T20:52:42+0000"
+          },
           {
             "id": "17917269123286764",
             "media_type": "VIDEO",
@@ -250,15 +259,6 @@
             "like_count": 8,
             "comments_count": 0,
             "timestamp": "2026-11-19T21:37:15+0000"
-          },
-          {
-            "id": "17992276793876799",
-            "media_type": "CAROUSEL_ALBUM",
-            "media_url": "assets/instagram/meleycia/17992276793876799.jpg",
-            "permalink": "https://www.instagram.com/p/Df27oZDn0d9/",
-            "like_count": 10,
-            "comments_count": 0,
-            "timestamp": "2026-11-17T21:47:58+0000"
           }
         ]
       }
@@ -267,10 +267,19 @@
       "username": "pallmetal",
       "name": "Pall-Metal",
       "profile_picture_url": "assets/instagram/pallmetal/profile.jpg",
-      "followers_count": 12340,
-      "media_count": 264,
+      "followers_count": 12381,
+      "media_count": 265,
       "media": {
         "data": [
+          {
+            "id": "17917351122567266",
+            "media_type": "IMAGE",
+            "media_url": "assets/instagram/pallmetal/17917351122567266.jpg",
+            "permalink": "https://www.instagram.com/p/Dgs5j6GJyud/",
+            "like_count": 2,
+            "comments_count": 0,
+            "timestamp": "2026-12-08T20:48:56+0000"
+          },
           {
             "id": "18190373797421457",
             "media_type": "VIDEO",
@@ -315,15 +324,6 @@
             "like_count": 33,
             "comments_count": 3,
             "timestamp": "2026-11-22T21:30:05+0000"
-          },
-          {
-            "id": "17990301306073788",
-            "media_type": "CAROUSEL_ALBUM",
-            "media_url": "assets/instagram/pallmetal/17990301306073788.jpg",
-            "permalink": "https://www.instagram.com/p/Df276jhG_1Z/",
-            "like_count": 12,
-            "comments_count": 0,
-            "timestamp": "2026-11-17T21:50:27+0000"
           }
         ]
       }
