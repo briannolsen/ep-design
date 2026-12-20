@@ -1,7 +1,7 @@
 {
   "source": "instagram-graph-api/business_discovery",
   "sample": false,
-  "updated_at": "2026-12-19T14:56:13.443Z",
+  "updated_at": "2026-12-20T15:10:30.795Z",
   "accounts": [
     {
       "username": "grupoalbani_",
@@ -72,7 +72,7 @@
       "username": "big_globos",
       "name": "Big Globos",
       "profile_picture_url": "assets/instagram/big_globos/profile.jpg",
-      "followers_count": 16436,
+      "followers_count": 16435,
       "media_count": 220,
       "media": {
         "data": [
@@ -81,7 +81,7 @@
             "media_type": "VIDEO",
             "media_url": "assets/instagram/big_globos/18123670006957254.jpg",
             "permalink": "https://www.instagram.com/reel/DhEGBmBuLLd/",
-            "like_count": 9,
+            "like_count": 11,
             "comments_count": 0,
             "timestamp": "2026-12-17T21:00:04+0000"
           },
@@ -202,7 +202,7 @@
       "username": "meleycia",
       "name": "Melé y Cía",
       "profile_picture_url": "assets/instagram/meleycia/profile.jpg",
-      "followers_count": 6280,
+      "followers_count": 6279,
       "media_count": 142,
       "media": {
         "data": [
@@ -267,7 +267,7 @@
       "username": "pallmetal",
       "name": "Pall-Metal",
       "profile_picture_url": "assets/instagram/pallmetal/profile.jpg",
-      "followers_count": 12474,
+      "followers_count": 12481,
       "media_count": 268,
       "media": {
         "data": [
@@ -285,7 +285,7 @@
             "media_type": "CAROUSEL_ALBUM",
             "media_url": "assets/instagram/pallmetal/18127205896937158.jpg",
             "permalink": "https://www.instagram.com/p/Dg-9Y8Om2Nw/",
-            "like_count": 5,
+            "like_count": 6,
             "comments_count": 0,
             "timestamp": "2026-12-15T21:08:39+0000"
           },
@@ -303,7 +303,7 @@
             "media_type": "IMAGE",
             "media_url": "assets/instagram/pallmetal/17917351122567266.jpg",
             "permalink": "https://www.instagram.com/p/Dgs5j6GJyud/",
-            "like_count": 6,
+            "like_count": 7,
             "comments_count": 0,
             "timestamp": "2026-12-08T20:48:56+0000"
           },
