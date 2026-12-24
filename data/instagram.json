@@ -1,7 +1,7 @@
 {
   "source": "instagram-graph-api/business_discovery",
   "sample": false,
-  "updated_at": "2026-12-23T16:27:12.389Z",
+  "updated_at": "2026-12-24T16:17:39.124Z",
   "accounts": [
     {
       "username": "grupoalbani_",
@@ -72,7 +72,7 @@
       "username": "big_globos",
       "name": "Big Globos",
       "profile_picture_url": "assets/instagram/big_globos/profile.jpg",
-      "followers_count": 16444,
+      "followers_count": 16446,
       "media_count": 222,
       "media": {
         "data": [
@@ -81,7 +81,7 @@
             "media_type": "CAROUSEL_ALBUM",
             "media_url": "assets/instagram/big_globos/18121554974012886.jpg",
             "permalink": "https://www.instagram.com/p/DhRGR5DE-aD/",
-            "like_count": 4,
+            "like_count": 5,
             "comments_count": 0,
             "timestamp": "2026-12-22T22:12:40+0000"
           },
@@ -90,7 +90,7 @@
             "media_type": "VIDEO",
             "media_url": "assets/instagram/big_globos/18388334323236568.jpg",
             "permalink": "https://www.instagram.com/reel/DhOcrU4zO8O/",
-            "like_count": 4,
+            "like_count": 5,
             "comments_count": 0,
             "timestamp": "2026-12-21T21:31:12+0000"
           },
@@ -100,7 +100,7 @@
             "media_url": "assets/instagram/big_globos/18123670006957254.jpg",
             "permalink": "https://www.instagram.com/reel/DhEGBmBuLLd/",
             "like_count": 12,
-            "comments_count": 1,
+            "comments_count": 0,
             "timestamp": "2026-12-17T21:00:04+0000"
           },
           {
@@ -118,7 +118,7 @@
             "media_url": "assets/instagram/big_globos/18100897070693702.jpg",
             "permalink": "https://www.instagram.com/p/Dg_Njotkc3w/",
             "like_count": 5,
-            "comments_count": 1,
+            "comments_count": 0,
             "timestamp": "2026-12-15T23:29:55+0000"
           },
           {
@@ -137,7 +137,7 @@
       "username": "donaidesa",
       "name": "Donaide",
       "profile_picture_url": "assets/instagram/donaidesa/profile.jpg",
-      "followers_count": 6040,
+      "followers_count": 6036,
       "media_count": 141,
       "media": {
         "data": [
@@ -146,7 +146,7 @@
             "media_type": "CAROUSEL_ALBUM",
             "media_url": "assets/instagram/donaidesa/18004823349113347.jpg",
             "permalink": "https://www.instagram.com/p/DhRBunfJcI5/",
-            "like_count": 2,
+            "like_count": 3,
             "comments_count": 0,
             "timestamp": "2026-12-22T21:32:54+0000"
           },
@@ -202,7 +202,7 @@
       "username": "meleycia",
       "name": "Melé y Cía",
       "profile_picture_url": "assets/instagram/meleycia/profile.jpg",
-      "followers_count": 6302,
+      "followers_count": 6329,
       "media_count": 143,
       "media": {
         "data": [
@@ -211,7 +211,7 @@
             "media_type": "CAROUSEL_ALBUM",
             "media_url": "assets/instagram/meleycia/18112861373195126.jpg",
             "permalink": "https://www.instagram.com/p/DhRF_d3pQ5w/",
-            "like_count": 2,
+            "like_count": 3,
             "comments_count": 0,
             "timestamp": "2026-12-22T22:10:09+0000"
           },
@@ -267,7 +267,7 @@
       "username": "pallmetal",
       "name": "Pall-Metal",
       "profile_picture_url": "assets/instagram/pallmetal/profile.jpg",
-      "followers_count": 12539,
+      "followers_count": 12548,
       "media_count": 269,
       "media": {
         "data": [
@@ -276,7 +276,7 @@
             "media_type": "VIDEO",
             "media_url": "assets/instagram/pallmetal/18362500891172273.jpg",
             "permalink": "https://www.instagram.com/reel/DhRCk0JhwhE/",
-            "like_count": 15,
+            "like_count": 18,
             "comments_count": 2,
             "timestamp": "2026-12-22T21:41:39+0000"
           },
@@ -285,7 +285,7 @@
             "media_type": "VIDEO",
             "media_url": "assets/instagram/pallmetal/18162873151450294.jpg",
             "permalink": "https://www.instagram.com/reel/DhEGEr_Be5B/",
-            "like_count": 14,
+            "like_count": 15,
             "comments_count": 0,
             "timestamp": "2026-12-17T21:00:06+0000"
           },
