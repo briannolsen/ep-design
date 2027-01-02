@@ -1,7 +1,7 @@
 {
   "source": "instagram-graph-api/business_discovery",
   "sample": false,
-  "updated_at": "2027-01-01T17:14:54.442Z",
+  "updated_at": "2027-01-02T16:05:30.794Z",
   "accounts": [
     {
       "username": "grupoalbani_",
@@ -72,7 +72,7 @@
       "username": "big_globos",
       "name": "Big Globos",
       "profile_picture_url": "assets/instagram/big_globos/profile.jpg",
-      "followers_count": 16559,
+      "followers_count": 16588,
       "media_count": 226,
       "media": {
         "data": [
@@ -90,7 +90,7 @@
             "media_type": "CAROUSEL_ALBUM",
             "media_url": "assets/instagram/big_globos/18121232888109741.jpg",
             "permalink": "https://www.instagram.com/p/DhjGw9ME8W7/",
-            "like_count": 3,
+            "like_count": 4,
             "comments_count": 0,
             "timestamp": "2026-12-29T22:03:14+0000"
           },
@@ -137,7 +137,7 @@
       "username": "donaidesa",
       "name": "Donaide",
       "profile_picture_url": "assets/instagram/donaidesa/profile.jpg",
-      "followers_count": 6035,
+      "followers_count": 6034,
       "media_count": 143,
       "media": {
         "data": [
@@ -202,7 +202,7 @@
       "username": "meleycia",
       "name": "Melé y Cía",
       "profile_picture_url": "assets/instagram/meleycia/profile.jpg",
-      "followers_count": 6522,
+      "followers_count": 6528,
       "media_count": 145,
       "media": {
         "data": [
@@ -267,7 +267,7 @@
       "username": "pallmetal",
       "name": "Pall-Metal",
       "profile_picture_url": "assets/instagram/pallmetal/profile.jpg",
-      "followers_count": 12671,
+      "followers_count": 12680,
       "media_count": 270,
       "media": {
         "data": [
@@ -285,7 +285,7 @@
             "media_type": "VIDEO",
             "media_url": "assets/instagram/pallmetal/18095039909695582.jpg",
             "permalink": "https://www.instagram.com/reel/DhWELnKBIOb/",
-            "like_count": 11,
+            "like_count": 12,
             "comments_count": 0,
             "timestamp": "2026-12-24T20:30:06+0000"
           },
